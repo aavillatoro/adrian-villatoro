@@ -103,8 +103,6 @@ nav {
   width: min(440px, calc(100% - 64px));
   justify-content: space-between;
   color: var(--gray);
-  font-family: "VT323", monospace;
-  font-size: 22px;
 }
 /* transparent border reserves the space so the box appears without a shift.
    square corners, no blur, to read like a gba menu cursor. */
@@ -116,7 +114,7 @@ nav a {
 nav a:hover { color: var(--white); border-color: var(--white); }
 nav a:focus-visible { outline: none; color: var(--white); border-color: var(--white); }
 @media (max-width: 520px) {
-  nav { width: calc(100% - 32px); font-size: 19px; }
+  nav { width: calc(100% - 32px); font-size: 15px; }
   nav a { padding-inline: 6px; }
 }
 

@@ -180,6 +180,11 @@ export default function Home() {
             <div>
               <h3>Experience</h3>
               <div className="entry">
+                <strong>VT Dining</strong>
+                <span>2026-PRESENT</span>
+                <p>Student Staff</p>
+              </div>
+              <div className="entry">
                 <strong>Van Leeuwen Ice Cream</strong>
                 <span>2026</span>
                 <p>Server</p>
