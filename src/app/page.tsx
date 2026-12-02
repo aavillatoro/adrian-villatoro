@@ -220,7 +220,7 @@ export default function Home() {
             <p className="hobbies-text">
               Outside of coding, I enjoy many different hobbies. I play a ton of
               Valorant and eventually hit Radiant. As IGL, I&apos;ve helped my
-              uni win over $1,000 in earnings across LANs in the east coast!
+              uni win over $2,000 in earnings across LANs in the east coast!
               I&apos;m also an avid Liverpool FC supporter (YNWA) and recently
               picked up bouldering.
             </p>
